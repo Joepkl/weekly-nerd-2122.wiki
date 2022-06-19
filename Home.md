@@ -151,6 +151,7 @@ Bij scroll based animations spreekt de naam voorzich. Dit zijn animaties die pla
 Met een throttle functie kan je aanpassen hoevaak een functie wordt aangeroepen. Het is niet nodig om bij elke pixel die wordt gescrollt functie aan te roepen. Hierdoor gaat de performace van jouw website ook erg achteruit. Hiervoor is een throttle functie bedacht. Wat dit doet is een tijdsinterval bepalen voor een toegewezen functie. Je kan dus een throttle maken met een tijdsinterval van 100ms, dan wordt de functie elke 100ms aangeroepen, en niet elke gescrollde pixel. 
 
 ### Voorbeeld van throttle functie
+
 //initialize throttleTimer as false
 let throttleTimer = false;
  
