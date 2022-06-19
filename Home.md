@@ -138,3 +138,32 @@ Bij scroll based animations spreekt de naam voorzich. Dit zijn animaties die pla
 ### Belangrijke JS elementen voor SBA
 * getBoundingClientRect().top -> Geeft de afstand vanaf de top van de viewport.
 * window.innerHeight -> Geeft de height van de viewport.
+* ClassList.add("")
+* ClassList.remove("")
+
+### Belangrijke CSS elementen voor SBA
+* Keyframes
+* Transform: translateX()
+* Transform: translateY()
+* Opacity
+
+### Performance (throttle function)
+Met een throttle functie kan je aanpassen hoevaak een functie wordt aangeroepen. Het is niet nodig om bij elke pixel die wordt gescrollt functie aan te roepen. Hierdoor gaat de performace van jouw website ook erg achteruit. Hiervoor is een throttle functie bedacht. Wat dit doet is een tijdsinterval bepalen voor een toegewezen functie. Je kan dus een throttle maken met een tijdsinterval van 100ms, dan wordt de functie elke 100ms aangeroepen, en niet elke gescrollde pixel. 
+
+### Voorbeeld van throttle functie
+//initialize throttleTimer as false
+let throttleTimer = false;
+ 
+const throttle = (callback, time) => {
+    //don't run the function while throttle timer is true
+    if (throttleTimer) return;
+     
+    //first set throttle timer to true so the function doesn't run
+    throttleTimer = true;
+     
+    setTimeout(() => {
+        //call the callback function in the setTimeout and set the throttle timer to false after the indicated time has passed 
+        callback();
+        throttleTimer = false;
+    }, time);
+}
