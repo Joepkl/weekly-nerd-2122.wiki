@@ -70,3 +70,6 @@ Verder in de presentatie ging ze in op hoe je hier rekening mee kan houden als o
 * Verschillende opties voor contact (livechat, chatbot, email, telefoon)
 * Duidelijkheid in buttons (niet "Volgende", maar bijvoorbeeld "Betalen")
 
+# Weekly mingle bedrijven
+
+# Artikelen
