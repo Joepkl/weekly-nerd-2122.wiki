@@ -121,3 +121,16 @@ https://ambrero.nl/kennis/reactjs
 
 
 ## **Scroll based animations**
+
+### Wat zijn scroll based animations?
+Bij scroll based animations spreekt de naam voorzich. Dit zijn animaties die plaatsvinden wanneer de gebruiker door een webpagina heen scrollt. Het trekt aandacht en zorgt voor een mooie interactie met de gebruiker op een website. Door dit soort animaties kan je al snel een professionele uitstraling aan een website meegeven. Wel moet je net zoals bij andere animatie niet teveel er in op gaan. Als je over de top gaat kan het de gebruiker afleiden van de belangrijke content op jouw website. 
+
+### Hoe schrijf je een scroll based animation?
+1. De eerste stap is duidelijke sematisch correcte HTML.
+2. Met CSS stijl je de elementen die je wilt animeren. Je kan bijvoorbeeld een opacity van 0 meegeven, om dit later te veranderen. Hierdoor kan je bijvoorbeeld scroll based fade-in/fade-out animaties maken. Verder maak je een CSS class aan die nog niet is toegepast. Hierin codeer je de animatie die je wil gaan toepassen wanneer een gebruiker door de pagina scrollt.
+3. Met JS schrijf je een functie, daarin voeg je in een if(){} statement de class toe wanneer het element in beeld is. In de else(){} van het statement zet je classList.remove om de animatie weer te laten stoppen als er voorbij het element is gescrollt.
+4. Door een eventlistener op het scroll event te zetten start je de functie. Bijvoorbeeld window.addEventListener("scroll", revealAnimatie);
+
+### Belangrijke JS elementen voor SBA
+* getBoundingClientRect().top -> Geeft de afstand vanaf de top van de viewport.
+* window.innerHeight -> Geeft de height van de viewport.
