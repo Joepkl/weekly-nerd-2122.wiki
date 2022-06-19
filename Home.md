@@ -153,3 +153,9 @@ Met een throttle functie kan je aanpassen hoevaak een functie wordt aangeroepen.
 ### Voorbeeld van throttle functie
 
 <img width="805" alt="Schermafbeelding 2022-06-19 om 22 45 30" src="https://user-images.githubusercontent.com/74242736/174499750-2c915239-258b-491c-98ce-f1c53358ddb6.png">
+
+Vervolgens moet je de throttle nog invoeren bij de eventlistener. Dat doe je op onderstaande manier.
+
+window.addEventListener('scroll', () => {
+  throttle(handleScrollAnimation, 250);
+})
