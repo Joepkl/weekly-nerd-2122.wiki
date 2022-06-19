@@ -76,8 +76,22 @@ Verder in de presentatie ging ze in op hoe je hier rekening mee kan houden als o
 ## **Responsive coding**
 
 ### Wat houdt responsive coding in?
-Responsive coderen is de laatste jaren een heel belangrijk aspect geworden. Als developer moet je hier rekening mee houden, en ervaring mee hebben om een goed toegankelijke website te bouwen. Door de groei van mobiel gebruik op het internet de laatste jaren kan je dit niet overslaan tijdens het bouwen van een website. Tegenwoordig zijn er zoveel verschillende soorten maten schermen, dat je overal rekening mee moet houden. Dat is wat de term responsive coding inhoudt. Niet voor alleen desktop en mobiel een website maken, maar ook voor alles wat daar tussen valt. 
+Responsive coderen is de laatste jaren een heel belangrijk aspect geworden. Als developer moet je hier rekening mee houden, en ervaring mee hebben om een goed toegankelijke website te bouwen. Door de groei van mobiel gebruik op het internet de laatste jaren kan je dit niet overslaan tijdens het bouwen van een website. Tegenwoordig zijn er zoveel verschillende soorten maten schermen, dat je overal rekening mee moet houden. Dat is wat de term responsive coding inhoudt. Niet voor alleen desktop en mobiel een website maken, maar ook voor alles wat daar 
+tussen valt. 
 
-### **React framework**
+### Reflowing content
+Reflowing content doelt op content van een website die zich aanpast aan de breedte van het scherm van een gebruiker. Er zijn een aantal elementen die zich automatisch aanpassen aan de breedte van het scherm. Denk hierbij aan bijvoorbeeld een Paragraph element die de tekst onder elkaar neer zit i.p.v. in de breedte wanneer het scherm smaller wordt. 
 
-### **Scroll based animations**
+### Fixed content
+Vaak wordt er een vaste width gegeven aan elementen. Dat kan vaak geen kwaad maar het is belangrijk om rekening te houden dat het fout kan gaan met een vaste width. Voor kleine elementen zoals buttons kan het geen kwaad, maar wanneer jij grotere elementen een vaste width geeft, kan dit fout gaan op smallere schermformaten. 
+
+### Relative content
+De beste manier om content te stylen is vaak een relatieve width geven. Hierbij is de breedte van de content relatief aan bijvoorbeeld een parent element, tekstgrootte, ViewWidth, ViewHeight. 
+
+### Combinatie van fixed en relative content
+Het beste werkt om goed na te denken over welke elementen een vaste grootte hebben, en welke elementen niet. Wanneer je in een website alles gaat baseren op VW en VH gaat het ook niet goed. Het is belangrijk om rekening te houden met bepaalde design principles. Denk hierbij aan regellengte en minimale tekstgrootte van 16px (1em). Deze regels overschrijd je wanneer je alles mee laat schalen van desktop formaat naar een mobiel scherm. Vandaar dat er een combinatie tussen fixed en relative content moet worden gemaakt. Bijvoorbeeld buttons, zoekbalken en lettergrootte kan je het beste een fixed width geven. Terwijl andere elementen vaak het beste wel met een relatieve grootte gecodeerd kunnen worden. 
+
+
+## **React framework**
+
+## **Scroll based animations**
