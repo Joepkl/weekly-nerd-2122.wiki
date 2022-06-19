@@ -1,6 +1,6 @@
 ## Weekly nerds
 
-**Cyd Stumpel**
+### **Cyd Stumpel**
 
 Cyd is een freelance developer. Ze krijgt vaak een design ontworpen door andere mensen, en gaat dan aan de slag om het uit te werken met code. Ze bouwt dus als het ware de ontworpen producten voor bedrijven. Ze gaf in haar presentatie een lijstje van punten wat voor haar belangrijk is om op te letten bij het maken van producten.
 
