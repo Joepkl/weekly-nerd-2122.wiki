@@ -1,4 +1,4 @@
-## Weekly nerds
+# Weekly nerds
 
 ### **Cyd Stumpel**
 
