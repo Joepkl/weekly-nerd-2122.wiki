@@ -70,6 +70,14 @@ Verder in de presentatie ging ze in op hoe je hier rekening mee kan houden als o
 * Verschillende opties voor contact (livechat, chatbot, email, telefoon)
 * Duidelijkheid in buttons (niet "Volgende", maar bijvoorbeeld "Betalen")
 
-# Weekly mingle bedrijven
 
 # Artikelen
+
+## **Responsive coding**
+
+### Wat houdt responsive coding in?
+Responsive coderen is de laatste jaren een heel belangrijk aspect geworden. Als developer moet je hier rekening mee houden, en ervaring mee hebben om een goed toegankelijke website te bouwen. Door de groei van mobiel gebruik op het internet de laatste jaren kan je dit niet overslaan tijdens het bouwen van een website. Tegenwoordig zijn er zoveel verschillende soorten maten schermen, dat je overal rekening mee moet houden. Dat is wat de term responsive coding inhoudt. Niet voor alleen desktop en mobiel een website maken, maar ook voor alles wat daar tussen valt. 
+
+### **React framework**
+
+### **Scroll based animations**
