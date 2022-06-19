@@ -94,6 +94,12 @@ Het beste werkt om goed na te denken over welke elementen een vaste grootte hebb
 ### Breakpoints
 In een design van websites zijn er altijd breakpoints wanneer het schermformaat verandert. Hierbij is het belangrijk deze punten te identificeren en oplossingen voor te bedenken. Dit wordt vaak gedaan aan de hand van mediaqueries. Met een mediaquery is het mogelijk om nieuwe CSS regels te schrijven (en dus eerder geschreven CSS over te schrijven). Je kan hierbij een min of max width aangeven voor wanneer deze CSS van toepassing is. Hierdoor kan je dus bij breakpoints aanpassingen doen, die alleen op het punt waar het fout gaat gaan werken. Dan kan de rest van de geschreven CSS intact blijven.
 
+### Bronnen
+https://learn.shayhowe.com/advanced-html-css/responsive-web-design/
+https://university.webflow.com/lesson/intro-to-responsive-design?utm_source=google&utm_medium=searchutm_campaign=&utm_term=dsa-1189187412464__self-serve_ss_paid-bb&gclid=Cj0KCQjwkruVBhCHARIsACVIiOzy0Jrk8LpPY9BXjP3nF28GAeFmQY50LzSCFn2yiYhEaXJPUPR21BcaAm6REALw_wcB
+
 ## **React framework**
+
+##
 
 ## **Scroll based animations**
