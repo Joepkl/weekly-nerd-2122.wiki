@@ -114,6 +114,10 @@ Dit houdt in dat je elk element van de DOM tree kan aanpassen en beheren. Hierbi
 * Open Source en uit te breiden met plug-ins
 * Code wordt netter en makkelijker leesbaar
 
+### Nadelen van een library zoals React
+* Het kost tijd om te leren werken met een library
+* Het kan veel tijd kosten om op te zetten, daarom wordt het vooral gebruikt bij grote projecten
+
 ### Bronnen
 https://generalassemb.ly/blog/what-is-a-javascript-library/
 https://beeproger.com/blog/react-wat-is-het-en-hoe-werkt-het/#:~:text=React%20JS%20is%20een%20open,zelf%20je%20eigen%20mappenstructuur%20bouwen.
