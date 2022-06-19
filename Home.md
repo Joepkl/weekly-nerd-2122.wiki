@@ -152,19 +152,4 @@ Met een throttle functie kan je aanpassen hoevaak een functie wordt aangeroepen.
 
 ### Voorbeeld van throttle functie
 
-//initialize throttleTimer as false
-let throttleTimer = false;
- 
-const throttle = (callback, time) => {
-    //don't run the function while throttle timer is true
-    if (throttleTimer) return;
-     
-    //first set throttle timer to true so the function doesn't run
-    throttleTimer = true;
-     
-    setTimeout(() => {
-        //call the callback function in the setTimeout and set the throttle timer to false after the indicated time has passed 
-        callback();
-        throttleTimer = false;
-    }, time);
-}
+<img width="805" alt="Schermafbeelding 2022-06-19 om 22 45 30" src="https://user-images.githubusercontent.com/74242736/174499750-2c915239-258b-491c-98ce-f1c53358ddb6.png">
