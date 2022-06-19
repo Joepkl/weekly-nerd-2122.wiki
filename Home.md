@@ -1,3 +1,3 @@
-Welcome to the weekly-nerd-2122 wiki!
+## Weekly nerds
 
-# hjabhbasas
+sdsd
