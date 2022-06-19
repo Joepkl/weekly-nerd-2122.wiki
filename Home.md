@@ -96,6 +96,7 @@ In een design van websites zijn er altijd breakpoints wanneer het schermformaat 
 
 ### Bronnen
 https://learn.shayhowe.com/advanced-html-css/responsive-web-design/
+
 https://university.webflow.com/lesson/intro-to-responsive-design?utm_source=google&utm_medium=searchutm_campaign=&utm_term=dsa-1189187412464__self-serve_ss_paid-bb&gclid=Cj0KCQjwkruVBhCHARIsACVIiOzy0Jrk8LpPY9BXjP3nF28GAeFmQY50LzSCFn2yiYhEaXJPUPR21BcaAm6REALw_wcB
 
 ## **React framework**
@@ -120,7 +121,9 @@ Dit houdt in dat je elk element van de DOM tree kan aanpassen en beheren. Hierbi
 
 ### Bronnen
 https://generalassemb.ly/blog/what-is-a-javascript-library/
+
 https://beeproger.com/blog/react-wat-is-het-en-hoe-werkt-het/#:~:text=React%20JS%20is%20een%20open,zelf%20je%20eigen%20mappenstructuur%20bouwen.
+
 https://ambrero.nl/kennis/reactjs
 
 
@@ -164,4 +167,5 @@ window.addEventListener('scroll', () => {
 https://webdesign.tutsplus.com/tutorials/animate-on-scroll-with-javascript--cms-36671
 
 https://alvarotrigo.com/blog/css-animations-scroll/#:~:text=What%20are%20CSS%20Scroll%20Animations,text%2C%20images%2C%20and%20videos.
+
 https://alvarotrigo.com/blog/css-animations-scroll/
