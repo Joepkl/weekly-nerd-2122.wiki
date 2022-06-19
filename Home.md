@@ -29,3 +29,44 @@ Fenna is een oudstudent van CMD. Ze had als voorbeeld van haar werk een website 
 ### **Krijn Hoetmer**
 
 Krijn is een developer die websites bouwt die tegen een stootje kunnen. In zijn presentatie zei hij: "Ga uit van dat mensen je website misbruiken, en probeer daar zo goed mogelijk op voorbereid te zijn." Daarmee doelt hij dus dat je bij een website bouwen moet voorbereid zijn op het ergste, dan weet je zeker dat je website goed werkt, en gebruiksvriendelijk is. Krijn heeft zelf een scoresysteem gemaakt voor zijn badminton vereniging. Wat heel vet was, is dat hij ook liet zien dat zijn systeem nu echt gebruikt wordt. Met het systeem kunnen mensen door een QR code te scannen zelf de score van een wedstrijd bijhouden op hun telefoon. Ik vond het in deze presentatie vooral erg leuk om te zien hoe hij voor een bestaand probleem zelf een oplossing had gemaakt die echt gebruikt wordt. Verder gaf hij mee in zijn presentatie dat je bij het ontwikkelen van applicaties altijd moet openstaan voor verbeteringen.
+
+
+### **Vitaly Friedman**
+
+Vitaly vertelde vooral over UI en hoe je bepaalde dingen juist goed of slecht aanpakt. In zijn presentatie kwam het er vooral op neer dat er vaak heel veel data is. Het is heel belangrijk om deze data op een duidelijke manier aan de gebruiker te presenteren. Sommige dingen moet je juist heel eenvoudig houden om niet teveel onnodige info aan de gebruiker te geven. Terwijl op andere punten vaak juist te weinig data aan de gebruiker wordt gepresenteerd. Een voorbeeld die hij gaf is dat een errormelding zo kort en duidelijk mogelijk moet zijn, maar wel de kern van het probleem moet uitleggen, zodat de gebruiker zo snel mogelijk weer door kan. Ook gaf hij een voorbeeld van een navigatie menu dat op hover werkte, en dat dit echt uitermate onhandig is. 
+
+### **Chanel Mepchen**
+
+Chanel is een developer bij het bedrijf Triple. Wij leren bij CMD een beetje het begin van hoe je werkt in een bedrijf, en hoe je kan samen werken met andere designers/developers. Bijvoorbeeld door het overleggen en versies op Github. Bij de presentatie van Chanel kwam naar voren hoe erg onze manier van werken nu verschilt van hoe ze het bij Triple doen. Daar is het werkproces nog een stuk uitgebreider. Ze gaf een lijst van dingen die zij gebruiken tijdens het proces van een nieuw product bouwen. Ik vond het interessant om te zien hoeveel Triple gebruikt in zo'n proces, maar ik kwam er ook achter dat ik dus nog veel dingen heb om over te leren. De meeste van deze punten heb ik geen ervaring mee.
+
+* Git (voor versies)
+* NPM (packages installeren)
+* Frameworks zoals React en Vue (om tijd te besparen)
+* Typescript
+* ES lint en Prettier (om de code duidelijk te houden)
+* SASS (preprocessor voor CSS)
+
+
+### **Leonie Watson**
+
+Leonie is een blind persoon die in haar presentatie vertelde over accessibility van het web voor mensen met een beperking. In haar presentatie kwam naar voren hoe belachelijk moeilijk het kan zijn om op het web te navigeren als je blind bent. Er al heel veel verbeteringen gemaakt in de afgelopen tijd, maar vergeleken met een persoon die het web normaal kan gebruiken blijf het bizar. Ze vertelde over screenreaders, nadruk leggen op woorden, verschillende stemmen van screenreaders, goede interpunctie, en alt tekst van afbeeldingen. Haar presentatie was voornamelijk een demonstratie van deze onderwerpen. Ze nam je eigenlijk een beetje mee in hoe zij het web beleefd, en wat voor haar wel en niet goed werkt. Ook benadrukte ze in haar presentatie dat zij niet representatief is voor de hele groep. Maar ik denk persoonlijk dat ze een erg goede uitleg gaf, en dat als hier rekening mee wordt gehouden heel veel mensen beter het web kunnen gebruiken. Al met al vond ik het een interessante presentatie, met veel nieuwe inzichten waar ik nog nooit over had nagedacht.
+
+
+### **Rian Rietveld**
+
+Bij de presentatie van Rian ging het vooral over accessibilty voor mensen met een cognitieve beperking. Voorbeelden die zij hier van gaf waren:
+
+* ADHD
+* Autisme
+* Dyslexie
+* Angststoornis
+
+Bij deze beperkingen is er vaak behoefte aan een duidelijke structuur en goed leesbare tekst.
+Verder in de presentatie ging ze in op hoe je hier rekening mee kan houden als ontwerper. Er zijn een aantal belangrijke punten waar je op kan letten.
+
+* Duidelijke navigatie
+* Duidelijk leesbare tekst (tekstgrootte, kopjes, ruimte tussen alinea's/kopjes)
+* Visueel elementen uitwerken niet alleen tekstueel
+* Verschillende opties voor contact (livechat, chatbot, email, telefoon)
+* Duidelijkheid in buttons (niet "Volgende", maar bijvoorbeeld "Betalen")
+
