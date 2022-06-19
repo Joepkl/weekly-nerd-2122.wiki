@@ -111,8 +111,10 @@ React is de populairste JS library op dit moment. Het wordt ingezet voor single 
 * Open Source en uit te breiden met plug-ins
 * Code wordt netter en makkelijker leesbaar
 
-### React components
-Zoals eerder beschreven bestaat een library uit herbruikbare stukjes code. Deze stukjes code noem je components. Hieronder ga ik een aantal van de beste/populairste components van React uitleggen. 
+### Bronnen
+https://generalassemb.ly/blog/what-is-a-javascript-library/
+https://beeproger.com/blog/react-wat-is-het-en-hoe-werkt-het/#:~:text=React%20JS%20is%20een%20open,zelf%20je%20eigen%20mappenstructuur%20bouwen.
+https://ambrero.nl/kennis/reactjs
 
 
 ## **Scroll based animations**
