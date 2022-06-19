@@ -162,5 +162,6 @@ window.addEventListener('scroll', () => {
 
 ### Bronnen
 https://webdesign.tutsplus.com/tutorials/animate-on-scroll-with-javascript--cms-36671
+
 https://alvarotrigo.com/blog/css-animations-scroll/#:~:text=What%20are%20CSS%20Scroll%20Animations,text%2C%20images%2C%20and%20videos.
 https://alvarotrigo.com/blog/css-animations-scroll/
