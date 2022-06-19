@@ -91,6 +91,12 @@ De beste manier om content te stylen is vaak een relatieve width geven. Hierbij 
 ### Combinatie van fixed en relative content
 Het beste werkt om goed na te denken over welke elementen een vaste grootte hebben, en welke elementen niet. Wanneer je in een website alles gaat baseren op VW en VH gaat het ook niet goed. Het is belangrijk om rekening te houden met bepaalde design principles. Denk hierbij aan regellengte en minimale tekstgrootte van 16px (1em). Deze regels overschrijd je wanneer je alles mee laat schalen van desktop formaat naar een mobiel scherm. Vandaar dat er een combinatie tussen fixed en relative content moet worden gemaakt. Bijvoorbeeld buttons, zoekbalken en lettergrootte kan je het beste een fixed width geven. Terwijl andere elementen vaak het beste wel met een relatieve grootte gecodeerd kunnen worden. 
 
+### Breakpoints
+In een design van websites zijn er altijd breakpoints wanneer het schermformaat verandert. Hierbij is het belangrijk deze punten te identificeren en oplossingen voor te bedenken. Dit wordt vaak gedaan aan de hand van mediaqueries. Met een @media only screen and (max-width: 600px) {
+  body {
+    background-color: lightblue;
+  }
+}
 
 ## **React framework**
 
